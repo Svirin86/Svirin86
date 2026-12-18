@@ -1,60 +1,33 @@
-# 👋 Hi there! I'm Alexander (Svirin86)
+# Bearwolf: 3D printing and design
 
----
+Hi, I'm Alexander. I design and 3D print parts and products in Wrocław, Poland.
 
-## 🧠 About Me
+**Open for orders.** Send me your idea, sketch, photo or 3D model.
 
-- 🛠️ Working in the **DevOps** and **Infrastructure** field
-- ⚡ Specializing in **Blockchain Validators** (Cosmos SDK, Tendermint)
-- 🛡️ Active **Validator** for the **Planq** blockchain network
-- 🚀 Passionate about **automation**, **monitoring**, and **scaling** systems
-- 🌱 Continuously learning new technologies like **Kubernetes**, **Terraform**, and **Go**
-- 🌿 Managing and monitoring validator nodes across multiple networks
-- 📫 How to reach me: [Telegram](https://t.me/oleksandrsvirin) | Discord: `Oleksandr86`
+## What I make
 
----
+- Functional and spare parts
+- Figurines and miniatures
+- Custom one-off items
 
-## 🛠 Skills & Tech Stack
+## Equipment
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-</div>
+- **Bambu Lab H2D**: FDM, two nozzles, up to 325 × 320 × 325 mm with one nozzle
+- **Creality K2 Pro**: FDM, up to 300 × 300 × 300 mm
+- **Elegoo Saturn 4 Ultra 16K**: resin, up to 211 × 118 × 220 mm, for fine detail
 
----
+## Tools
 
-## 🌎 Networks and Projects
+Fusion 360, Python
 
-- 🛡️ **Planq** — Active Blockchain Validator
-- 🚀 **Tenderduty Monitoring** — Custom monitoring for validator uptime and performance
-- 🔧 **Ansible Playbooks** — Automated deployments for node infrastructure
-- ☁️ **Terraform Modules** — IaC templates for scalable validator environments
+## Po polsku
 
----
+Projektuję i drukuję w 3D we Wrocławiu: części funkcjonalne i zamienne, figurki oraz przedmioty na zamówienie.
 
-## 🔗 My Validator
+**Przyjmuję zamówienia.** Wyślij pomysł, szkic, zdjęcie lub model 3D.
 
-[![Stake with BearWolf](https://img.shields.io/badge/Stake%20With-BearWolf-brightgreen?style=for-the-badge&logo=blockchain)](https://ping.pub/planq/staking/plqvaloper1udap37p6q7actrrfgl8m5yq53ghaea4v35z384)
+## Contact / Kontakt
 
-- 🛡️ [BearWolf Validator on Ping.pub](https://ping.pub/planq/staking/plqvaloper1udap37p6q7actrrfgl8m5yq53ghaea4v35z384)
-- 🔥 Providing reliable infrastructure, 24/7 uptime, strong security, and active governance participation.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Svirin86&show_icons=true&theme=tokyonight" alt="BearWolf's GitHub Stats" />
-</p>
-
----
+- Email: [svirinoleksandr@yahoo.com](mailto:svirinoleksandr@yahoo.com)
+- Telegram: [oleksandrsvirin](https://t.me/oleksandrsvirin)
+- Discord: `Oleksandr86`
